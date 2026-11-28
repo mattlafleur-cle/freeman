@@ -3,6 +3,10 @@
 Instructions for Claude sessions working on **thefreemanshirt.com** (Marcus Freeman Leave No Doubt tribute landing page).
 See README.md for file layout and the product-to-URL mapping.
 
+## Communication
+
+- Always respond to the owner in as succinct terms as possible.
+
 ## Deploying
 
 - GitHub Pages publishes **every push to `main`** to the live site within about a minute.
